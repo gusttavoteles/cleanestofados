@@ -1,8 +1,9 @@
 # Histórico de alterações
 
-Cada versão tem uma tag no GitHub. Para voltar a uma versão anterior, veja "Como reverter" no fim deste arquivo.
+Cada versão aponta para o commit em que foi publicada. Para voltar a uma versão anterior, veja "Como reverter" no fim deste arquivo.
 
 ## v1.1 (13/12/2026): Tabela de preços, fotos e vídeos novos
+Commit `dd2eed0`.
 
 **Site completo (`site/index.html`)**
 - Nova seção **Tabela de preços** (`#catalogo`), com abas por categoria: Sofás; Cadeiras, poltronas e puffs; Colchões e quarto; Automotivo; Aeronaves.
@@ -23,10 +24,11 @@ Cada versão tem uma tag no GitHub. Para voltar a uma versão anterior, veja "Co
 - `assets/video/`: 7 vídeos comprimidos (MP4, sem áudio) e a capa de cada um (WebP).
 
 ## v1.0 (08/12/2026): Primeira versão
+Commit `169b1a6`.
 - `index.html`: link na bio com cards para o WhatsApp, card para o site e galeria.
 - `site/index.html`: site completo com serviços, galeria, vídeos do Instagram, passo a passo, depoimentos, dúvidas e formulário de orçamento.
 
 ## Como reverter
-- Ver a versão anterior: `git checkout v1.0`
-- Desfazer a v1.1 criando um novo commit (seguro, mantém o histórico): `git revert <commit da v1.1>` e depois `git push`
-- Pelo GitHub: abra a aba **Tags**, escolha `v1.0` e baixe ou compare os arquivos.
+- Ver os arquivos de uma versão no GitHub: abra `https://github.com/gusttavoteles/cleanestofados/tree/169b1a6` (troque pelo commit da versão).
+- Desfazer a v1.1 com segurança, mantendo o histórico: `git revert dd2eed0` e depois `git push`.
+- Ver exatamente o que mudou: `https://github.com/gusttavoteles/cleanestofados/compare/169b1a6...dd2eed0`.
