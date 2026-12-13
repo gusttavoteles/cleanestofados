@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GS Clean Estofados</title>
-<meta name="claude:search" content="Mini site de link na bio de uma empresa de higienização de estofados em Goiânia e região. O visitante toca em cartões que abrem o WhatsApp ou o site completo com a mensagem pronta para cada serviço e vê uma galeria de fotos dos trabalhos. Visual azul e verde, coluna única no estilo Linktree.">
+<meta name="claude:search" content="Mini site de link na bio de uma empresa de higienização de estofados em Goiânia e região. O visitante toca em cartões que abrem o WhatsApp o site completo ou a tabela de preços com a mensagem pronta para cada serviço e vê uma galeria de fotos dos trabalhos. Visual azul e verde, coluna única no estilo Linktree.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -157,7 +157,7 @@ const cards = [
   ["","drop","Impermeabilização","Proteção contra líquidos no tecido","Olá! Quero saber sobre a impermeabilização de estofados."],
   ["","win","Limpeza de vidros","Janelas e vidros sem marcas","Olá! Quero um orçamento para limpeza de vidros."]
 ];
-const siteCard = `<a class="card site" href="site/"><span class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><rect x="3" y="5" width="26" height="20" rx="3"/><path d="M3 11h26M11 29h10M16 25v4"/><circle cx="7" cy="8" r=".6" fill="currentColor"/><circle cx="10" cy="8" r=".6" fill="currentColor"/></svg></span><span><b>Conheça nosso site</b><small>Serviços, fotos, vídeos e orçamento</small></span><svg class="go" width="22" height="22"><use href="#arr"/></svg></a>`;
+const siteCard = `<a class="card site" href="site/"><span class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><rect x="3" y="5" width="26" height="20" rx="3"/><path d="M3 11h26M11 29h10M16 25v4"/><circle cx="7" cy="8" r=".6" fill="currentColor"/><circle cx="10" cy="8" r=".6" fill="currentColor"/></svg></span><span><b>Conheça nosso site</b><small>Serviços, fotos, vídeos e orçamento</small></span><svg class="go" width="22" height="22"><use href="#arr"/></svg></a><a class="card site" href="site/#catalogo"><span class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M4 16V5a1 1 0 0 1 1-1h11l12 12-12 12z"/><circle cx="10" cy="10" r="2.2"/></svg></span><span><b>Tabela de preços</b><small>Valores por peça e estimativa na hora</small></span><svg class="go" width="22" height="22"><use href="#arr"/></svg></a>`;
 document.getElementById("cards").innerHTML = cards.map(c => `<a class="card ${c[0]}" href="${wa(c[4])}" target="_blank" rel="noopener"><span class="ic">${ic[c[1]]}</span><span><b>${c[2]}</b><small>${c[3]}</small></span><svg class="go" width="22" height="22"><use href="#arr"/></svg></a>` + (c[0] === "main" ? siteCard : "")).join("");
 
 const IMG = {g0:"assets/img/g0.webp",g1:"assets/img/g1.webp",g2:"assets/img/g2.webp",g3:"assets/img/g3.webp",g4:"assets/img/g4.webp",g5:"assets/img/g5.webp",g6:"assets/img/g6.webp",g7:"assets/img/g7.webp"};
